@@ -4,4 +4,4 @@
 
 Команда:
 - [Жохов Максим](https://github.com/zhohov)
-- 
+- [Гаврилюк Владислав](https://github.com/hahaclassic)
